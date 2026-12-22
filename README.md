@@ -62,3 +62,4 @@ Adopt one habit from day one: leave the low band at its default and only touch t
 Plugin Alliance and Brainworx are trademarks of their respective owners. bx Console SSL 4000 E is an independent emulation product, and SSL is a trademark of Solid State Logic. This interview reflects one engineer's habits, not vendor guidance.
 
 <!-- m:f73c72b937 -->
+
